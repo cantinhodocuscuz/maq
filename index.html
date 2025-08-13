@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Delivery de Maquiagem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Delivery de Maquiagem Planaltina DF</h1>
+      <div class="small">Receba beleza na sua casa!</div>
+    </div>
+    <div class="header-contato">
+      <span class="small" style="margin-right:18px">Contato: (61) 99824-7363</span>
+      <button id="adminBtn" class="btn" title="Acessar suporte/admin" style="margin-left:8px;">💬 Suporte</button>
+      <button id="carrinhoBtn" class="btn" title="Ver carrinho" style="margin-left:8px;">🛒 Carrinho</button>
+    </div>
+  </header>
+  <main class="container">
+    <section id="productsSection">
+      <div style="display:flex;justify-content:space-between;align-items:end">
+        <div>
+          <h2 style="margin:0">Catálogo</h2>
+          <div class="small">Escolha seus produtos favoritos</div>
+        </div>
+        <div>
+          <input id="searchInput" placeholder="Buscar produto..." style="padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        </div>
+      </div>
+      <div class="grid" style="margin-top:18px"></div>
+    </section>
+  </main>
+  <div id="adminView" style="display:none;">
+    <div class="adminPanel">
+      <div class="adminHeader">
+        <div>
+          <h2 style="margin:0">Painel Admin</h2>
+          <div class="small">Adicione, edite ou remova produtos.</div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button id="closeAdmin" class="btn" style="background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.04)">Fechar</button>
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <div style="display:flex;gap:12px;align-items:center">
+          <input id="pName" placeholder="Nome do produto">
+          <input id="pPrice" placeholder="Preço (ex: 49.90)">
+          <input id="pImage" type="file" accept="image/*">
+          <button id="addProduct" class="btn">Adicionar</button>
+        </div>
+        <div class="adminList" id="adminList"></div>
+      </div>
+    </div>
+  </div>
+  <div id="carrinhoView" style="display:none;position:fixed;right:0;top:0;width:320px;height:100vh;background:var(--card);box-shadow:0 0 24px #0009;z-index:10;padding:24px;overflow:auto;">
+    <h2>Carrinho</h2>
+    <div id="carrinhoList"></div>
+    <button id="fecharCarrinho" class="btn" style="margin-top:12px;">Fechar</button>
+  </div>
+  <div id="modalGaleria" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.85);z-index:999;align-items:center;justify-content:center;">
+    <div id="galeriaFotos" style="display:flex;gap:12px;flex-wrap:wrap;max-width:90vw;max-height:80vh;align-items:center;justify-content:center;"></div>
+    <button id="fecharGaleria" class="btn" style="position:absolute;top:24px;right:24px;">Fechar</button>
+  </div>
+  <footer class="footer">
+  <div>
+    <span>© 2025 Delivery de Maquiagem Planaltina DF</span>
+    <span style="margin-left:16px;">Desenvolvido com 💖 por você</span>
+    <h2>entregas de 09:00 as 20:00</h2>
+    <h> @bastto_marketing</h3>
+    <button id="adminBtn" class="btn" title="Acessar suporte/admin" style="margin-left:18px;">💬 Admin</button>
+  </div>
+</footer>
+  <script type="module" src="script.js"></script></script>
+</body>
+</html>
